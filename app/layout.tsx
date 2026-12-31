@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://hackernews.love"),
   title: "Good ideas. Mixed reviews. · Hacker News Love",
   description:
-    "A small library of big what-ifs. Explore the first impressions, later chapters, and open questions behind 22 projects from the Hacker News archives.",
+    "A small library of big what-ifs. Explore the first impressions, later chapters, and open questions behind projects from the Hacker News archives.",
   alternates: { canonical: "/" },
   openGraph: {
     title: "Good ideas. Mixed reviews. · Hacker News Love",
